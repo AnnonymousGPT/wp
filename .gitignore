@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/*
+!data/.gitkeep
+.wa-profile/
+logs/
+dist/
+v ai/
